@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 326" width="1200" height="326">
+<defs><pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="12" cy="12" r="1.5" fill="#d6cfed"/></pattern></defs>
+<rect width="1200" height="326" rx="26" fill="#f5f3ff"/><rect width="1200" height="326" rx="26" fill="url(#dots)"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#241a44">
+<text x="64" y="156" font-size="102" font-weight="bold" letter-spacing="-5">Hitet</text>
+<text x="70" y="222" font-size="35" letter-spacing="-1">Think together on a canvas.</text>
+<g stroke="#7964be" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M675 161H748m-10-9 10 9-10 9M895 161H918Q939 161 939 140V99Q939 78 960 78H985m-10-9 10 9-10 9M939 140V222Q939 243 960 243H985m-10-9 10 9-10 9"/></g>
+<g transform="rotate(-7 612 161)"><rect x="548" y="100" width="130" height="130" rx="5" fill="#e6ddc6"/><rect x="546" y="94" width="130" height="130" rx="5" fill="#ffe794"/><path d="M572 128h72m-72 15h45" stroke="#d9ad45" stroke-width="6" stroke-linecap="round"/><text x="570" y="194" font-size="29" font-weight="bold">Idea</text></g>
+<path d="M824 84L901 161 824 238 747 161Z" fill="#7350e8"/><g font-size="23" font-weight="bold" text-anchor="middle"><text x="824" y="169" fill="white">Ready?</text><rect x="992" y="42" width="150" height="72" rx="36" fill="#b0efd8"/><text x="1067" y="86">Ship</text><rect x="992" y="207" width="150" height="72" rx="16" fill="#ffd3e6"/><text x="1067" y="251">Revise</text></g>
+<path d="M674 205l48 19-22 7-9 22Z" fill="#7350e8" stroke="white" stroke-width="4" stroke-linejoin="round"/><path d="M1084 98l41 21-20 5-9 20Z" fill="#158468" stroke="white" stroke-width="4" stroke-linejoin="round"/>
+</g></svg>
